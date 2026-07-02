@@ -1,0 +1,15 @@
+pandas
+numpy
+faker
+geopandas
+shapely
+scikit-learn
+matplotlib
+plotly
+xgboost
+lightgbm
+catboost
+streamlit
+openpyxl
+folium
+geopy
